@@ -10,8 +10,9 @@ I do independent security research, mostly on code that has to survive untrusted
 
 ## Selected patches
 
+Only fixes that have been merged upstream are listed here.
+
 - `parse`: bounded the `{:ts}` day field to avoid an `OverflowError` (merged) - https://github.com/r1chardj0n3s/parse/pull/319
-- `pdfplumber`: malformed page-box, structure-tree, and annotation handling (in review) - https://github.com/jsvine/pdfplumber/pulls?q=is%3Apr+author%3Amti4V2
 
 ## How I report
 
