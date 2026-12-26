@@ -13,6 +13,10 @@ I do independent security research, mostly on code that has to survive untrusted
 Only fixes that have been merged upstream are listed here.
 
 - `parse`: bounded the `{:ts}` day field to avoid an `OverflowError` (merged) - https://github.com/r1chardj0n3s/parse/pull/319
+- `libnfs`: finished UDP replies and queued broadcast PDUs safely (merged) - https://github.com/sahlberg/libnfs/pull/657
+- `protobuf-c`: fixed bytes presence when merging duplicate submessages (merged) - https://github.com/protobuf-c/protobuf-c/pull/842
+- `pikepdf`: raised a clean error for malformed inline images instead of `IndexError` (merged) - https://github.com/pikepdf/pikepdf/pull/789
+- `smart_open`: stopped repeated GETs on an empty S3 response body by raising `OSError` (merged) - https://github.com/piskvorky/smart_open/pull/1043
 
 ## How I report
 
